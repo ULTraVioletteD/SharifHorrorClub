@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#09070b" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="description" content="راهنمای قوانین، زمان‌بندی ورود و نقشه مسیر دانشکده شیمی برای شرکت‌کنندگان حلقهٔ ادبیات وحشت دانشگاه صنعتی شریف" />
+  <title>حلقهٔ ادبیات وحشت | قوانین و مسیر برگزاری — دانشگاه صنعتی شریف</title>
+
+  <!-- Lightweight Persian fonts with fast display swap & clean system fallback -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-void: #08070a;
+      --bg-deep: #100d13;
+      --bg-card: rgba(20, 16, 24, 0.86);
+      --bg-card-solid: #151119;
+      --border-subtle: rgba(207, 166, 104, 0.16);
+      --border-strong: rgba(207, 166, 104, 0.34);
+      --text-parchment: #efe7d8;
+      --text-muted: #aba08e;
+      --text-faint: #776d60;
+      --crimson: #c22b36;
+      --crimson-bright: #e4444f;
+      --crimson-soft: rgba(194, 43, 54, 0.16);
+      --gold: #d2a96b;
+      --gold-soft: rgba(210, 169, 107, 0.13);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --font-sans: 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, sans-serif;
+      --font-serif: 'Amiri', 'Vazirmatn', Georgia, serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-void);
+      color: var(--text-parchment);
+      font-family: var(--font-sans);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      background-color: var(--bg-void);
+      color: var(--text-parchment);
+      line-height: 1.8;
+      overflow-x: clip;
+      position: relative;
+      padding-bottom: calc(2.5rem + env(safe-area-inset-bottom, 0px));
+    }
+
+    /* Ambient dark vignette & candlelight backdrop (iOS Safari safe — no background-attachment: fixed) */
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(620px 420px at 50% -6%, rgba(194, 43, 54, 0.19), transparent 68%),
+        radial-gradient(500px 360px at 85% 32%, rgba(210, 169, 107, 0.06), transparent 70%),
+        radial-gradient(520px 400px at 15% 75%, rgba(150, 26, 38, 0.11), transparent 72%),
+        linear-gradient(180deg, #0b080e 0%, #070609 55%, #0a070c 100%);
+      transform: translateZ(0);
+    }
+
+    /* Subtle film grain overlay */
+    .ambient-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      opacity: 0.035;
+      background-image: radial-gradient(rgba(239, 231, 216, 0.9) 0.6px, transparent 0.6px);
+      background-size: 18px 18px;
+    }
+
+    .page-shell {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: calc(1.25rem + env(safe-area-inset-top, 0px)) 1rem 2rem;
+    }
+
+    /* Top sticky mini navigation */
+    .quick-nav {
+      position: sticky;
+      top: calc(0.5rem + env(safe-area-inset-top, 0px));
+      z-index: 20;
+      display: flex;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.4rem;
+      margin-bottom: 1.5rem;
+      background: rgba(14, 11, 18, 0.78);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .quick-nav a {
+      flex: 1;
+      text-align: center;
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      font-weight: 500;
+      padding: 0.5rem 0.65rem;
+      border-radius: 999px;
+      transition: color 0.2s ease, background-color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .quick-nav a:hover,
+    .quick-nav a:focus-visible {
+      color: var(--text-parchment);
+      background: rgba(210, 169, 107, 0.12);
+      outline: none;
+    }
+
+    /* Hero Card */
+    .hero {
+      text-align: center;
+      padding: 2rem 1.25rem 1.75rem;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(194, 43, 54, 0.14), transparent 62%),
+        var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 15%;
+      right: 15%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0.65;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.15rem, 7vw, 3.1rem);
+      font-weight: 700;
+      margin: 0 0 0.4rem;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+      color: var(--text-parchment);
+      text-shadow: 0 4px 24px rgba(0, 0, 0, 0.7);
+    }
+
+    .hero-sub {
+      margin: 0 auto 0.65rem;
+      max-width: 520px;
+      font-size: 0.98rem;
+      color: var(--gold);
+      font-weight: 500;
+    }
+
+    .hero-host {
+      margin: 0;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .ornament-line {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      margin: 1.35rem auto 1.2rem;
+      max-width: 260px;
+      color: var(--gold);
+      opacity: 0.55;
+    }
+
+    .ornament-line::before,
+    .ornament-line::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    /* Event Date Banner */
+    .date-banner {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem 1.1rem;
+      padding: 0.65rem 1.15rem;
+      background: rgba(10, 8, 13, 0.72);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      font-size: 0.9rem;
+      color: var(--text-parchment);
+      margin-bottom: 0;
+    }
+
+    .date-banner span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .date-banner svg {
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    /* Section Styling */
+    section {
+      margin-top: 1.75rem;
+      scroll-margin-top: 4.5rem;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 0.9rem;
+      padding: 0 0.25rem;
+    }
+
+    .section-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: var(--gold-soft);
+      border: 1px solid var(--border-subtle);
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .section-title-wrap h2 {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      margin: 0;
+      line-height: 1.25;
+      color: var(--text-parchment);
+    }
+
+    .section-title-wrap p {
+      margin: 0.1rem 0 0;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* Rule Cards */
+    .rules-grid {
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .rule-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.9rem;
+      padding: 1.15rem 1.1rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .rule-card::before {
+      content: '';
+      position: absolute;
+      inset-inline-start: 0;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: linear-gradient(180deg, var(--crimson-bright), rgba(210, 169, 107, 0.45));
+    }
+
+    .rule-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: rgba(194, 43, 54, 0.12);
+      border: 1px solid rgba(228, 68, 79, 0.26);
+      color: #f38a92;
+      flex-shrink: 0;
+      margin-top: 0.1rem;
+    }
+
+    .rule-body h3 {
+      margin: 0 0 0.3rem;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-parchment);
+    }
+
+    .rule-body p {
+      margin: 0;
+      font-size: 0.89rem;
+      color: var(--text-muted);
+      line-height: 1.8;
+    }
+
+    .rule-body strong {
+      color: var(--text-parchment);
+      font-weight: 600;
+    }
+
+    .tag-inline {
+      display: inline-block;
+      padding: 0.05rem 0.48rem;
+      border-radius: 6px;
+      background: rgba(210, 169, 107, 0.14);
+      border: 1px solid rgba(210, 169, 107, 0.28);
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.84rem;
+      margin: 0 0.1rem;
+    }
+
+    /* Campus Map Panel */
+    .map-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1rem;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    .route-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .route-btn {
+      appearance: none;
+      font-family: var(--font-sans);
+      cursor: pointer;
+      min-height: 48px;
+      padding: 0.55rem 0.7rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+      background: rgba(11, 9, 15, 0.82);
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.15rem;
+      transition: all 0.2s ease;
+    }
+
+    .route-btn small {
+      font-size: 0.7rem;
+      font-weight: 400;
+      opacity: 0.8;
+    }
+
+    .route-btn.active {
+      background: linear-gradient(180deg, rgba(194, 43, 54, 0.22), rgba(20, 14, 22, 0.95));
+      border-color: rgba(228, 68, 79, 0.65);
+      color: var(--text-parchment);
+      box-shadow: 0 0 20px rgba(194, 43, 54, 0.18);
+    }
+
+    .map-frame {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid rgba(210, 169, 107, 0.22);
+      background: #0b090f;
+    }
+
+    .campus-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      font-family: var(--font-sans);
+    }
+
+    .campus-svg text {
+      direction: rtl;
+      unicode-bidi: isolate;
+    }
+
+    /* Animated walking path on SVG */
+    .route-path {
+      fill: none;
+      stroke: #ff4d5a;
+      stroke-width: 4.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 9 8;
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      filter: drop-shadow(0 0 6px rgba(255, 77, 90, 0.75));
+    }
+
+    .route-path.active {
+      opacity: 1;
+      animation: march 1.4s linear infinite;
+    }
+
+    @keyframes march {
+      from { stroke-dashoffset: 34; }
+      to { stroke-dashoffset: 0; }
+    }
+
+    .target-pulse {
+      transform-origin: 120px 128px;
+      animation: beaconPulse 2.4s ease-out infinite;
+    }
+
+    @keyframes beaconPulse {
+      0% { opacity: 0.85; transform: scale(0.85); }
+      70% { opacity: 0; transform: scale(2.1); }
+      100% { opacity: 0; transform: scale(2.1); }
+    }
+
+    .map-caption {
+      margin-top: 0.8rem;
+      padding: 0.75rem 0.9rem;
+      border-radius: var(--radius-sm);
+      background: rgba(9, 7, 13, 0.8);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    .map-caption strong {
+      color: var(--gold);
+    }
+
+    .map-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.15rem;
+      margin-top: 0.75rem;
+      padding-top: 0.7rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .legend-swatch {
+      width: 11px;
+      height: 11px;
+      border-radius: 3px;
+      display: inline-block;
+    }
+
+    .external-map-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.85rem;
+    }
+
+    .ext-link {
+      flex: 1;
+      min-width: 140px;
+      min-height: 42px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.5rem 0.8rem;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--text-parchment);
+      background: rgba(210, 169, 107, 0.09);
+      border: 1px solid var(--border-subtle);
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .ext-link:hover {
+      background: rgba(210, 169, 107, 0.16);
+      border-color: var(--border-strong);
+    }
+
+    /* Indoor Building Guide */
+    .indoor-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1rem;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    .indoor-svg-wrap {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid rgba(210, 169, 107, 0.22);
+      background: #0c0910;
+      margin-bottom: 0.95rem;
+    }
+
+    .indoor-steps {
+      display: grid;
+      gap: 0.6rem;
+    }
+
+    .step-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.8rem;
+      padding: 0.85rem 0.9rem;
+      border-radius: var(--radius-sm);
+      background: rgba(11, 9, 15, 0.78);
+      border: 1px solid var(--border-subtle);
+      cursor: pointer;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .step-row.active {
+      border-color: rgba(228, 68, 79, 0.55);
+      background: linear-gradient(90deg, rgba(194, 43, 54, 0.16), rgba(14, 10, 18, 0.9));
+    }
+
+    .step-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 0.86rem;
+      font-weight: 800;
+      background: rgba(210, 169, 107, 0.14);
+      border: 1px solid rgba(210, 169, 107, 0.35);
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .step-row.active .step-num {
+      background: var(--crimson);
+      border-color: var(--crimson-bright);
+      color: #fff;
+    }
+
+    .step-content h3 {
+      margin: 0 0 0.18rem;
+      font-size: 0.94rem;
+      color: var(--text-parchment);
+    }
+
+    .step-content p {
+      margin: 0;
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    .indoor-hl {
+      transition: opacity 0.25s ease, filter 0.25s ease;
+    }
+
+    /* Footer */
+    .footer-card {
+      margin-top: 1.75rem;
+      padding: 1.25rem 1.1rem;
+      text-align: center;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+    }
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.55rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      min-height: 42px;
+      padding: 0.45rem 1.05rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: var(--text-parchment);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .social-pill.primary {
+      background: var(--crimson-soft);
+      border-color: rgba(228, 68, 79, 0.42);
+      color: #ffd7d9;
+    }
+
+    .social-pill:hover {
+      border-color: var(--gold);
+      background: rgba(210, 169, 107, 0.13);
+    }
+
+    .footer-meta {
+      margin: 0;
+      font-size: 0.76rem;
+      color: var(--text-faint);
+    }
+
+    /* Mobile tweaks for very narrow screens (e.g. iPhone SE 375px) */
+    @media (max-width: 480px) {
+      .page-shell {
+        padding-inline: 0.75rem;
+      }
+
+      .hero {
+        padding: 1.5rem 0.95rem 1.35rem;
+      }
+
+      .rule-card {
+        padding: 1rem 0.9rem;
+        gap: 0.75rem;
+      }
+
+      .rule-icon {
+        width: 38px;
+        height: 38px;
+      }
+
+      .map-card,
+      .indoor-card {
+        padding: 0.75rem;
+      }
+
+      .quick-nav a {
+        font-size: 0.76rem;
+        padding: 0.45rem 0.45rem;
+      }
+    }
+
+    /* Respect reduced motion preferences */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .route-path.active,
+      .target-pulse {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <main class="page-shell">
+    <!-- Sticky Quick Navigation -->
+    <nav class="quick-nav" aria-label="دسترسی سریع">
+      <a href="#rules">قوانین جلسه</a>
+      <a href="#campus-map">نقشهٔ دانشگاه</a>
+      <a href="#indoor-route">مسیر دانشکده شیمی</a>
+    </nav>
+
+    <!-- Hero Header -->
+    <header class="hero">
+      <h1>حلقهٔ ادبیات وحشت</h1>
+      <p class="hero-sub">تجربهٔ ترس به صورت تعاملی در فضای ادبیات وحشت کلاسیک جهان</p>
+      <p class="hero-host">کارگروه ادبیات دفتر مطالعات فرهنگی دانشگاه صنعتی شریف</p>
+
+      <div class="ornament-line" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M8 1L9.8 6.2L15 8L9.8 9.8L8 15L6.2 9.8L1 8L6.2 6.2L8 1Z" />
+        </svg>
+      </div>
+
+      <div class="date-banner">
+        <span>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          یکشنبه ۸ آذر • ساعت ۱۸:۰۰
+        </span>
+        <span>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          دانشگاه صنعتی شریف — دانشکده شیمی
+        </span>
+      </div>
+    </header>
+
+    <!-- Rules Section -->
+    <section id="rules" aria-labelledby="rules-heading">
+      <div class="section-header">
+        <div class="section-icon" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <div class="section-title-wrap">
+          <h2 id="rules-heading">قوانین حفظ اتمسفر جلسه</h2>
+          <p>رعایت این سه اصل برای تجربهٔ عمیقِ همهٔ حاضران ضروری است</p>
+        </div>
+      </div>
+
+      <div class="rules-grid">
+        <!-- Rule 1: Phone Off / Airplane Mode -->
+        <article class="rule-card">
+          <div class="rule-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="6" y="2" width="12" height="20" rx="2.5" />
+              <line x1="12" y1="18" x2="12.01" y2="18" />
+              <line x1="3" y1="3" x2="21" y2="21" />
+            </svg>
+          </div>
+          <div class="rule-body">
+            <h3>تاریکی مطلق؛ گوشی خاموش یا روی حالت پرواز</h3>
+            <p>
+              گوینده داستان را در محیطی <strong>تاریک و کاملاً ساکت</strong> روایت می‌کند. پیش از ورود به جلسه، حتماً گوشی خود را <strong>خاموش</strong> کنید یا روی <span class="tag-inline">حالت پرواز</span> قرار دهید و در طول جلسه به هیچ وجه آن را روشن نکنید (حتی نور صفحه‌نمایش یا لرزش اعلان فضای داستان را می‌شکند).
+            </p>
+          </div>
+        </article>
+
+        <!-- Rule 2: Entry Window -->
+        <article class="rule-card">
+          <div class="rule-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9.5" />
+              <polyline points="12 7 12 12 15.5 14" />
+            </svg>
+          </div>
+          <div class="rule-body">
+            <h3>بازهٔ ورود فقط ۱۷:۴۵ تا ۱۸:۰۵</h3>
+            <p>
+              ورود شرکت‌کنندگان تنها از ساعت <span class="tag-inline">۱۷:۴۵</span> تا <span class="tag-inline">۱۸:۰۵</span> انجام می‌شود. پس از ساعت <strong>۱۸:۰۵</strong> به منظور جلوگیری از برهم‌خوردن فضای جلسه، <strong>درِ سالن بسته خواهد شد</strong> و متأسفانه امکان ورود وجود نخواهد داشت.
+            </p>
+          </div>
+        </article>
+
+        <!-- Rule 3: No Exit During Main Session -->
+        <article class="rule-card">
+          <div class="rule-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+              <path d="M16 17l5-5-5-5" />
+              <line x1="21" y1="12" x2="9" y2="12" />
+              <line x1="2" y1="2" x2="22" y2="22" />
+            </svg>
+          </div>
+          <div class="rule-body">
+            <h3>عدم خروج تا پایان بخش اصلی (حدود ۱۸:۴۰)</h3>
+            <p>
+              برای حفظ اتمسفر تاریک و تمرکز روایت، <strong>در حین بخش اصلی امکان خروج وجود ندارد</strong>. بخش اصلی برنامه تا حدود ساعت <span class="tag-inline">۱۸:۴۰</span> ادامه دارد و پس از آن امکان خروج برای شرکت‌کنندگان فراهم است.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sharif University Atmospheric Campus Map -->
+    <section id="campus-map" aria-labelledby="map-heading">
+      <div class="section-header">
+        <div class="section-icon" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+        </div>
+        <div class="section-title-wrap">
+          <h2 id="map-heading">نقشهٔ پردیس دانشگاه صنعتی شریف</h2>
+          <p>موقعیت دانشکده شیمی در ضلع شمال‌غربی پردیس — ورودی خود را انتخاب کنید</p>
+        </div>
+      </div>
+
+      <div class="map-card">
+        <div class="route-tabs" role="tablist" aria-label="انتخاب مسیر ورود به دانشگاه">
+          <button type="button" class="route-btn active" data-route="energy" role="tab" aria-selected="true">
+            <span>از درب انرژی (تیموری)</span>
+            <small>کوتاه‌ترین مسیر • حدود ۳ دقیقه</small>
+          </button>
+          <button type="button" class="route-btn" data-route="azadi" role="tab" aria-selected="false">
+            <span>از درب اصلی (آزادی / BRT)</span>
+            <small>مسیر بلوار مرکزی • حدود ۷ دقیقه</small>
+          </button>
+        </div>
+
+        <div class="map-frame">
+          <!-- Accurate stylized nocturnal Sharif University of Technology Campus Map -->
+          <svg class="campus-svg" viewBox="0 0 600 760" direction="ltr" role="img" aria-label="نقشه شبانه پردیس دانشگاه صنعتی شریف و مسیر رسیدن به دانشکده شیمی">
+            <defs>
+              <radialGradient id="chemGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#e4444f" stop-opacity="0.45" />
+                <stop offset="65%" stop-color="#c22b36" stop-opacity="0.14" />
+                <stop offset="100%" stop-color="#c22b36" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="campusBg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#110d17" />
+                <stop offset="100%" stop-color="#09070d" />
+              </linearGradient>
+              <pattern id="mapGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+                <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(210,169,107,0.045)" stroke-width="1" />
+              </pattern>
+            </defs>
+
+            <!-- Base Parchment-Obsidian Background -->
+            <rect width="600" height="760" fill="url(#campusBg)" />
+            <rect width="600" height="760" fill="url(#mapGrid)" />
+
+            <!-- Compass Rose (Top Right) -->
+            <g transform="translate(548, 42)" opacity="0.78">
+              <circle cx="0" cy="0" r="18" fill="rgba(16,12,22,0.8)" stroke="rgba(210,169,107,0.35)" stroke-width="1" />
+              <path d="M0 -13 L4 -2 L0 -5 L-4 -2 Z" fill="#e4444f" />
+              <path d="M0 13 L3 2 L0 5 L-3 2 Z" fill="#8b7d6b" />
+              <text x="0" y="-21" text-anchor="middle" fill="#d2a96b" font-size="11.5" font-weight="700">ش</text>
+            </g>
+
+            <!-- Metro Sharif Direction Note (Top) -->
+            <g opacity="0.88">
+              <text x="358" y="27" text-anchor="middle" fill="#b8ae9c" font-size="12" font-weight="600">↑ به سمت تیموری و مترو دانشگاه شریف</text>
+            </g>
+
+            <!-- Surrounding Streets -->
+            <!-- North street: خیابان شهید قاسمی -->
+            <path d="M 16 62 L 265 62 L 352 72 L 584 72" fill="none" stroke="#1e1826" stroke-width="24" />
+            <path d="M 16 62 L 265 62 L 352 72 L 584 72" fill="none" stroke="rgba(210,169,107,0.22)" stroke-width="1" stroke-dasharray="6 6" />
+            <text x="122" y="52" text-anchor="middle" fill="#a29685" font-size="12.5" font-weight="600">خیابان شهید قاسمی</text>
+
+            <!-- West street: خیابان شهید صادقی -->
+            <path d="M 205 338 L 195 724" fill="none" stroke="#1b1623" stroke-width="18" />
+            <text x="176" y="535" text-anchor="middle" fill="#8e8373" font-size="12" transform="rotate(-88 176 535)">خیابان شهید صادقی</text>
+
+            <!-- South street: خیابان آزادی -->
+            <rect x="0" y="716" width="600" height="44" fill="#17121e" />
+            <line x1="0" y1="716" x2="600" y2="716" stroke="rgba(210,169,107,0.28)" stroke-width="1.2" />
+            <line x1="0" y1="738" x2="600" y2="738" stroke="rgba(210,169,107,0.16)" stroke-width="1" stroke-dasharray="10 8" />
+            <text x="325" y="747" text-anchor="middle" fill="#c9bca7" font-size="14" font-weight="700">خیابان آزادی</text>
+            <text x="518" y="747" text-anchor="middle" fill="#9c907f" font-size="11.5">ایستگاه BRT شریف</text>
+
+            <!-- Campus Perimeter Wall -->
+            <path d="M 48 80 L 262 80 L 352 88 L 542 88 L 542 714 L 204 714 L 214 334 L 46 312 Z"
+                  fill="rgba(18, 14, 24, 0.72)"
+                  stroke="rgba(210, 169, 107, 0.34)"
+                  stroke-width="1.6" />
+
+            <!-- Internal Green Courtyards (dark moody emerald-charcoal) -->
+            <!-- NW Iconic Circular Gardens (South of Chemistry / Materials / Library) -->
+            <g opacity="0.72">
+              <rect x="130" y="164" width="212" height="106" rx="10" fill="#131c18" stroke="rgba(124,166,136,0.18)" stroke-width="1" />
+              <circle cx="176" cy="212" r="24" fill="none" stroke="rgba(210,169,107,0.15)" stroke-width="2" />
+              <circle cx="242" cy="198" r="16" fill="none" stroke="rgba(210,169,107,0.14)" stroke-width="1.5" />
+              <circle cx="305" cy="218" r="24" fill="none" stroke="rgba(210,169,107,0.15)" stroke-width="2" />
+              <line x1="152" y1="212" x2="200" y2="212" stroke="rgba(210,169,107,0.13)" stroke-width="1.5" />
+              <line x1="176" y1="188" x2="176" y2="236" stroke="rgba(210,169,107,0.13)" stroke-width="1.5" />
+            </g>
+            <!-- Other subtle campus green spaces -->
+            <rect x="378" y="294" width="144" height="52" rx="8" fill="#131c18" opacity="0.55" />
+            <rect x="374" y="566" width="146" height="105" rx="8" fill="#131c18" opacity="0.4" />
+
+            <!-- Internal Campus Roads / Walkways -->
+            <!-- Main North-South Boulevard from Energy Gate down to Main Gate -->
+            <path d="M 364 88 L 364 256 Q 364 290 356 320 L 352 430 L 348 565 L 330 638 L 395 660 L 490 714"
+                  fill="none" stroke="#221b2c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+            <!-- East-West Northern Lane leading to Chemistry -->
+            <path d="M 364 96 L 292 94 L 116 94 L 116 146"
+                  fill="none" stroke="#221b2c" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+            <!-- Mid Courtyard path south of Library/Materials/Jaber to Chemistry -->
+            <path d="M 362 158 L 136 158"
+                  fill="none" stroke="#221b2c" stroke-width="10" stroke-linecap="round" />
+            <!-- Cross path by Math/Industries -->
+            <path d="M 354 328 L 216 328"
+                  fill="none" stroke="#221b2c" stroke-width="9" stroke-linecap="round" />
+
+            <!-- ================= CAMPUS BUILDINGS ================= -->
+            <!-- North-West Block -->
+            <!-- کتابخانه مرکزی -->
+            <rect x="292" y="100" width="62" height="52" rx="4" fill="#1f1927" stroke="rgba(210,169,107,0.34)" stroke-width="1.2" />
+            <text x="323" y="123" text-anchor="middle" fill="#dfd2be" font-size="11.5" font-weight="600">کتابخانه</text>
+            <text x="323" y="139" text-anchor="middle" fill="#dfd2be" font-size="11.5" font-weight="600">مرکزی</text>
+
+            <!-- علم و مواد -->
+            <rect x="232" y="100" width="54" height="52" rx="4" fill="#1f1927" stroke="rgba(210,169,107,0.3)" stroke-width="1.1" />
+            <text x="259" y="123" text-anchor="middle" fill="#cfc3b0" font-size="11.5" font-weight="600">علم و</text>
+            <text x="259" y="139" text-anchor="middle" fill="#cfc3b0" font-size="11.5" font-weight="600">مواد</text>
+
+            <!-- سالن جابر بن حیان -->
+            <rect x="174" y="100" width="52" height="52" rx="4" fill="#271824" stroke="rgba(210,169,107,0.38)" stroke-width="1.2" />
+            <text x="200" y="122" text-anchor="middle" fill="#e5d7c1" font-size="10.8" font-weight="600">جابر بن</text>
+            <text x="200" y="138" text-anchor="middle" fill="#e5d7c1" font-size="10.8" font-weight="600">حیان</text>
+
+            <!-- ریاضی و صنایع -->
+            <path d="M 68 258 L 208 258 L 208 250 L 268 250 L 268 286 L 246 286 L 246 318 L 190 318 L 190 294 L 68 294 Z"
+                  fill="#1b1622" stroke="rgba(210,169,107,0.24)" stroke-width="1" />
+            <text x="236" y="274" text-anchor="middle" fill="#b4a896" font-size="12" font-weight="600">ریاضی</text>
+            <text x="218" y="307" text-anchor="middle" fill="#a99d8b" font-size="11">صنایع</text>
+
+            <!-- North-East Block -->
+            <!-- سالن جباری و تالارها -->
+            <rect x="378" y="102" width="64" height="84" rx="4" fill="#221723" stroke="rgba(210,169,107,0.28)" stroke-width="1.1" />
+            <text x="410" y="140" text-anchor="middle" fill="#cfc3b0" font-size="11.5" font-weight="600">سالن</text>
+            <text x="410" y="156" text-anchor="middle" fill="#cfc3b0" font-size="11.5" font-weight="600">جباری</text>
+            <rect x="446" y="102" width="80" height="84" rx="4" fill="#1c1724" stroke="rgba(210,169,107,0.24)" stroke-width="1" />
+            <text x="486" y="148" text-anchor="middle" fill="#b4a896" font-size="12.5" font-weight="600">تالارها</text>
+
+            <!-- ابن سینا -->
+            <rect x="400" y="212" width="114" height="58" rx="4" fill="#1d1825" stroke="rgba(210,169,107,0.26)" stroke-width="1.1" />
+            <text x="457" y="246" text-anchor="middle" fill="#c7baa6" font-size="13" font-weight="600">ابن‌سینا</text>
+
+            <!-- ساختمان شهید رضایی -->
+            <rect x="366" y="288" width="40" height="72" rx="4" fill="#1b1623" stroke="rgba(210,169,107,0.24)" stroke-width="1" />
+            <text x="386" y="325" text-anchor="middle" fill="#b4a896" font-size="10.8" transform="rotate(-90 386 325)">شهید رضایی</text>
+
+            <!-- سالن البرز (سلف) -->
+            <rect x="418" y="346" width="88" height="62" rx="4" fill="#1d1825" stroke="rgba(210,169,107,0.24)" stroke-width="1" />
+            <text x="462" y="375" text-anchor="middle" fill="#c7baa6" font-size="12" font-weight="600">سالن البرز</text>
+            <text x="462" y="393" text-anchor="middle" fill="#9c907f" font-size="10.5">(سلف)</text>
+
+            <!-- مجتمع خدمات دانش‌بنیان -->
+            <rect x="370" y="428" width="152" height="68" rx="4" fill="#1b1622" stroke="rgba(210,169,107,0.22)" stroke-width="1" />
+            <text x="446" y="466" text-anchor="middle" fill="#b4a896" font-size="12">مجتمع خدمات دانش‌بنیان</text>
+
+            <!-- فیزیک -->
+            <rect x="364" y="514" width="90" height="44" rx="4" fill="#1d1825" stroke="rgba(210,169,107,0.26)" stroke-width="1" />
+            <text x="409" y="541" text-anchor="middle" fill="#c7baa6" font-size="12.5" font-weight="600">فیزیک</text>
+
+            <!-- برق -->
+            <rect x="354" y="572" width="84" height="52" rx="4" fill="#1d1825" stroke="rgba(210,169,107,0.26)" stroke-width="1" />
+            <text x="396" y="603" text-anchor="middle" fill="#c7baa6" font-size="13" font-weight="600">برق</text>
+
+            <!-- ریاست دانشگاه -->
+            <rect x="460" y="616" width="66" height="40" rx="4" fill="#1a1521" stroke="rgba(210,169,107,0.2)" stroke-width="1" />
+            <text x="493" y="641" text-anchor="middle" fill="#a29685" font-size="11">ریاست</text>
+
+            <!-- Mid-West Block -->
+            <!-- مهندسی شیمی و نفت -->
+            <rect x="262" y="346" width="68" height="64" rx="4" fill="#1c1724" stroke="rgba(210,169,107,0.24)" stroke-width="1" />
+            <text x="296" y="374" text-anchor="middle" fill="#b4a896" font-size="11">مهندسی</text>
+            <text x="296" y="391" text-anchor="middle" fill="#b4a896" font-size="11">شیمی و نفت</text>
+
+            <!-- کامپیوتر / سالن ربیعی -->
+            <rect x="268" y="424" width="68" height="58" rx="4" fill="#1e1826" stroke="rgba(210,169,107,0.26)" stroke-width="1" />
+            <text x="302" y="458" text-anchor="middle" fill="#c7baa6" font-size="12" font-weight="600">کامپیوتر</text>
+
+            <!-- تحقیقات زلزله -->
+            <rect x="266" y="494" width="62" height="64" rx="4" fill="#191420" stroke="rgba(210,169,107,0.2)" stroke-width="1" />
+            <text x="297" y="531" text-anchor="middle" fill="#9c907f" font-size="11">زلزله</text>
+
+            <!-- عمران -->
+            <rect x="242" y="574" width="70" height="54" rx="4" fill="#211724" stroke="rgba(210,169,107,0.28)" stroke-width="1" />
+            <text x="277" y="606" text-anchor="middle" fill="#cfc3b0" font-size="12.5" font-weight="600">عمران</text>
+
+            <!-- فلسفه علم / ITC -->
+            <rect x="248" y="644" width="62" height="56" rx="4" fill="#1a1521" stroke="rgba(210,169,107,0.2)" stroke-width="1" />
+            <text x="279" y="669" text-anchor="middle" fill="#a29685" font-size="10.8">فلسفه</text>
+            <text x="279" y="685" text-anchor="middle" fill="#a29685" font-size="10.8">علم</text>
+
+            <!-- مسجد (Iconic shape near South Gate) -->
+            <path d="M 332 644 L 376 630 L 420 674 L 410 706 L 328 706 Z"
+                  fill="#241725" stroke="rgba(210,169,107,0.38)" stroke-width="1.3" />
+            <polygon points="364,650 382,664 374,678 356,664" fill="rgba(96, 152, 184, 0.25)" stroke="rgba(140, 190, 220, 0.35)" stroke-width="1" />
+            <text x="364" y="696" text-anchor="middle" fill="#e5d7c1" font-size="13" font-weight="700">مسجد</text>
+
+            <!-- آمفی تئاتر مرکزی (positioned cleanly clear of درب اصلی) -->
+            <rect x="422" y="660" width="54" height="30" rx="4" fill="#1d1623" stroke="rgba(210,169,107,0.24)" stroke-width="1" />
+            <text x="449" y="679" text-anchor="middle" fill="#b4a896" font-size="10.5">آمفی‌تئاتر</text>
+
+            <!-- ================= TARGET: دانشکده شیمی ================= -->
+            <!-- Ambient Crimson Glow behind Chemistry Building -->
+            <circle cx="122" cy="134" r="76" fill="url(#chemGlow)" />
+
+            <!-- Chemistry Building Footprint (faithful L-shape at NW corner) -->
+            <path d="M 68 100 L 166 100 L 166 152 L 116 152 L 116 238 L 68 238 Z"
+                  fill="#3a131c"
+                  stroke="#f05a65"
+                  stroke-width="2.2" />
+
+            <!-- Animated Target Beacon -->
+            <circle class="target-pulse" cx="120" cy="128" r="14" fill="none" stroke="#ff5966" stroke-width="2" />
+            <circle cx="120" cy="128" r="6" fill="#ff4d5a" stroke="#fff0d9" stroke-width="1.6" />
+
+            <!-- Destination Label Badge -->
+            <rect x="58" y="156" width="118" height="35" rx="8" fill="rgba(14, 9, 16, 0.95)" stroke="#e4444f" stroke-width="1.5" />
+            <text x="117" y="179" text-anchor="middle" fill="#fff2de" font-size="14" font-weight="800">دانشکده شیمی</text>
+
+            <!-- ================= ANIMATED ROUTES ================= -->
+            <!-- Route 1: From Energy Gate (درب انرژی) -->
+            <path id="path-energy" class="route-path active"
+                  d="M 364 84 L 364 156 L 146 156 L 130 144" />
+
+            <!-- Route 2: From Azadi Main Gate (درب اصلی) -->
+            <path id="path-azadi" class="route-path"
+                  d="M 504 700 L 478 656 L 336 638 L 348 564 L 352 430 L 356 320 L 364 156 L 146 156 L 130 144" />
+
+            <!-- ================= CAMPUS GATES ================= -->
+            <!-- درب انرژی -->
+            <g>
+              <rect x="322" y="62" width="84" height="25" rx="6" fill="#17121e" stroke="#d2a96b" stroke-width="1.4" />
+              <text x="364" y="79" text-anchor="middle" fill="#f7e3be" font-size="12" font-weight="700">درب انرژی</text>
+            </g>
+
+            <!-- درب اصلی (سردر آزادی) -->
+            <g>
+              <rect x="466" y="700" width="84" height="25" rx="6" fill="#17121e" stroke="#d2a96b" stroke-width="1.4" />
+              <text x="508" y="717" text-anchor="middle" fill="#f7e3be" font-size="12" font-weight="700">درب اصلی</text>
+            </g>
+
+            <!-- درب نقلیه -->
+            <g opacity="0.82">
+              <rect x="194" y="702" width="70" height="23" rx="5" fill="#15101c" stroke="rgba(210,169,107,0.45)" stroke-width="1" />
+              <text x="229" y="718" text-anchor="middle" fill="#bfb3a0" font-size="11">درب نقلیه</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="map-caption" id="routeCaption">
+          <strong>مسیر پیشنهادی از درب انرژی (نزدیک به مترو دانشگاه شریف):</strong> پس از ورود از درب انرژی، مستقیم چند قدم جلو بروید و از کنار <strong>کتابخانه مرکزی</strong> به سمت راست (غرب) بپیچید؛ با عبور از مقابل <strong>علم و مواد</strong> و <strong>سالن جابر بن حیان</strong> مستقیماً به <strong>دانشکده شیمی</strong> می‌رسید.
+        </div>
+
+        <div class="map-legend">
+          <span class="legend-item"><span class="legend-swatch" style="background:#3a131c;border:1.5px solid #f05a65;"></span>دانشکده شیمی (محل برگزاری)</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#ff4d5a;"></span>مسیر پیاده‌روی</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#17121e;border:1.2px solid #d2a96b;"></span>ورودی‌های دانشگاه</span>
+        </div>
+
+        <div class="external-map-links">
+          <a class="ext-link" href="https://maps.google.com/?q=Department+of+Chemistry+Sharif+University+of+Technology+Tehran" target="_blank" rel="noopener noreferrer">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            باز کردن در گوگل‌مپ
+          </a>
+          <a class="ext-link" href="https://neshan.org/maps/search/%D8%AF%D8%A7%D9%86%D8%B4%DA%A9%D8%AF%D9%87%20%D8%B4%DB%8C%D9%85%DB%8C%20%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87%20%D8%B5%D9%86%D8%B9%D8%AA%DB%8C%20%D8%B4%D8%B1%DB%8C%D9%81" target="_blank" rel="noopener noreferrer">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+            جستجو در نشان
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Indoor Route Inside Chemistry Department -->
+    <section id="indoor-route" aria-labelledby="indoor-heading">
+      <div class="section-header">
+        <div class="section-icon" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>
+        </div>
+        <div class="section-title-wrap">
+          <h2 id="indoor-heading">مسیر داخل دانشکده شیمی</h2>
+          <p>روی هر مرحله بزنید تا روی نقشهٔ داخلی مشخص شود</p>
+        </div>
+      </div>
+
+      <div class="indoor-card">
+        <!-- Stylized Architectural Cutaway SVG of the 3 Indoor Steps -->
+        <div class="indoor-svg-wrap">
+          <svg class="campus-svg" viewBox="0 0 600 300" direction="ltr" role="img" aria-label="شماتیک سه مرحله مسیر داخل دانشکده شیمی: ورود از در، یک طبقه بالا از پله‌ها، ادامه راهروی سمت راست تا مسئول برگزاری">
+            <defs>
+              <linearGradient id="floorGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#191321" />
+                <stop offset="100%" stop-color="#110d17" />
+              </linearGradient>
+              <radialGradient id="hostGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#e4444f" stop-opacity="0.55" />
+                <stop offset="100%" stop-color="#e4444f" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+
+            <rect width="600" height="300" fill="#0b0810" />
+
+            <!-- Floor Divider Labels (text-anchor="middle" is 100% consistent across iOS Safari & Chrome) -->
+            <text x="502" y="32" text-anchor="middle" fill="#b4a896" font-size="13" font-weight="600">طبقه اول (یک طبقه بالا)</text>
+            <text x="536" y="274" text-anchor="middle" fill="#b4a896" font-size="13" font-weight="600">طبقه همکف</text>
+
+            <!-- Upper Floor Corridor (Floor 1) -->
+            <rect x="26" y="46" width="548" height="90" rx="10" fill="url(#floorGrad)" stroke="rgba(210,169,107,0.22)" stroke-width="1.2" />
+            <!-- Subtle corridor perspective lines -->
+            <line x1="332" y1="56" x2="554" y2="56" stroke="rgba(210,169,107,0.1)" stroke-width="1" />
+            <line x1="332" y1="126" x2="554" y2="126" stroke="rgba(210,169,107,0.1)" stroke-width="1" />
+            <text x="388" y="75" text-anchor="middle" fill="#cfc3b0" font-size="12.5" font-weight="600">راهروی سمت راست</text>
+
+            <!-- Ground Floor Lobby -->
+            <rect x="26" y="168" width="326" height="88" rx="10" fill="url(#floorGrad)" stroke="rgba(210,169,107,0.22)" stroke-width="1.2" />
+
+            <!-- Step 1 Group: Chemistry Entrance Door -->
+            <g id="svg-step-1" class="indoor-hl">
+              <rect x="42" y="180" width="106" height="54" rx="8" fill="rgba(210,169,107,0.1)" stroke="#d2a96b" stroke-width="1.5" />
+              <!-- Archway Door Icon -->
+              <path d="M 84 222 V 198 C 84 192 89 188 95 188 C 101 188 106 192 106 198 V 222" fill="none" stroke="#f0d5a4" stroke-width="2" />
+              <circle cx="101" cy="207" r="1.8" fill="#f0d5a4" />
+              <text x="95" y="250" text-anchor="middle" fill="#f1e4ce" font-size="12.5" font-weight="700">۱. درِ دانشکده شیمی</text>
+            </g>
+
+            <!-- Step 2 Group: Stairs Going Up One Floor -->
+            <g id="svg-step-2" class="indoor-hl">
+              <!-- Staircase Box connecting ground to floor 1 -->
+              <rect x="202" y="76" width="118" height="162" rx="8" fill="rgba(23, 17, 30, 0.96)" stroke="rgba(210,169,107,0.45)" stroke-width="1.4" />
+              <!-- Architectural Steps -->
+              <path d="M 218 214 H 234 V 196 H 250 V 178 H 266 V 160 H 282 V 142 H 298 V 120 H 310"
+                    fill="none" stroke="#d2a96b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              <text x="261" y="102" text-anchor="middle" fill="#f1e4ce" font-size="12.5" font-weight="700">۲. یک طبقه بالا</text>
+              <text x="261" y="230" text-anchor="middle" fill="#a99f8e" font-size="11">پله‌ها ↑</text>
+            </g>
+
+            <!-- Step 3 Group: Right Corridor to Host -->
+            <g id="svg-step-3" class="indoor-hl">
+              <circle cx="512" cy="94" r="38" fill="url(#hostGlow)" />
+              <rect x="458" y="64" width="108" height="58" rx="9" fill="#3a131c" stroke="#f05a65" stroke-width="1.8" />
+              <!-- Person / Host Silhouette -->
+              <circle cx="512" cy="81" r="6.5" fill="#ffd9c8" />
+              <path d="M 499 99 C 499 92 504 88 512 88 C 520 88 525 92 525 99" fill="none" stroke="#ffd9c8" stroke-width="2.1" stroke-linecap="round" />
+              <text x="512" y="114" text-anchor="middle" fill="#fff2de" font-size="12" font-weight="800">مسئول برگزاری</text>
+            </g>
+
+            <!-- Animated Continuous Path Connecting 1 -> 2 -> 3 -->
+            <path class="route-path active"
+                  d="M 152 208 L 218 208 L 296 122 L 320 96 L 452 96"
+                  stroke-width="3.8" />
+            <!-- Arrow head pointing to host -->
+            <polygon points="457,96 445,90 445,102" fill="#ff4d5a" />
+          </svg>
+        </div>
+
+        <div class="indoor-steps" id="indoorSteps">
+          <div class="step-row active" data-step="1" tabindex="0" role="button">
+            <span class="step-num">۱</span>
+            <div class="step-content">
+              <h3>ورود از درِ دانشکده شیمی</h3>
+              <p>پس از رسیدن به دانشکده شیمی در ضلع شمال‌غربی پردیس، از در اصلی وارد ساختمان شوید.</p>
+            </div>
+          </div>
+
+          <div class="step-row" data-step="2" tabindex="0" role="button">
+            <span class="step-num">۲</span>
+            <div class="step-content">
+              <h3>یک طبقه بالا رفتن از پله‌ها</h3>
+              <p>از راه‌پلهٔ ساختمان دقیقاً <strong>یک طبقه</strong> به سمت بالا بروید.</p>
+            </div>
+          </div>
+
+          <div class="step-row" data-step="3" tabindex="0" role="button">
+            <span class="step-num">۳</span>
+            <div class="step-content">
+              <h3>ادامهٔ راهروی دستِ راست تا مسئول برگزاری</h3>
+              <p>وقتی به طبقه بالا رسیدید، راهروی سمت <strong>راست</strong> خود را ادامه دهید تا به <strong>مسئول برگزاری</strong> برسید و راهنمایی شوید.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer & Links -->
+    <footer class="footer-card">
+      <div class="social-links">
+        <a class="social-pill primary" href="https://t.me/SharifHorrorClub" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+          کانال تلگرام (@SharifHorrorClub)
+        </a>
+      </div>
+
+      <p class="footer-meta">کارگروه ادبیات دفتر مطالعات فرهنگی دانشگاه صنعتی شریف • یکشنبه ۸ آذر، ساعت ۱۸:۰۰</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // 1. Campus Map Route Toggle
+      var routeButtons = document.querySelectorAll('.route-btn');
+      var pathEnergy = document.getElementById('path-energy');
+      var pathAzadi = document.getElementById('path-azadi');
+      var routeCaption = document.getElementById('routeCaption');
+
+      var captions = {
+        energy: '<strong>مسیر پیشنهادی از درب انرژی (نزدیک به مترو دانشگاه شریف):</strong> پس از ورود از درب انرژی، مستقیم چند قدم جلو بروید و از کنار <strong>کتابخانه مرکزی</strong> به سمت راست (غرب) بپیچید؛ با عبور از مقابل <strong>علم و مواد</strong> و <strong>سالن جابر بن حیان</strong> مستقیماً به <strong>دانشکده شیمی</strong> می‌رسید.',
+        azadi: '<strong>مسیر از درب اصلی (خیابان آزادی / BRT):</strong> پس از ورود از سردر آزادی، از کنار <strong>مسجد</strong> وارد بلوار اصلی دانشگاه شوید و مستقیم به سمت شمال (کنار <strong>برق، فیزیک، کامپیوتر</strong> و <strong>ساختمان شهید رضایی</strong>) ادامه دهید؛ کنار <strong>کتابخانه مرکزی</strong> به سمت چپ (غرب) بپیچید و پس از عبور از <strong>علم و مواد</strong> و <strong>جابر بن حیان</strong> به <strong>دانشکده شیمی</strong> می‌رسید.'
+      };
+
+      routeButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var route = btn.getAttribute('data-route');
+          routeButtons.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+          if (pathEnergy && pathAzadi) {
+            pathEnergy.classList.toggle('active', route === 'energy');
+            pathAzadi.classList.toggle('active', route === 'azadi');
+          }
+          if (routeCaption && captions[route]) {
+            routeCaption.innerHTML = captions[route];
+          }
+        });
+      });
+
+      // 2. Indoor Steps Interactive Highlight
+      var stepRows = document.querySelectorAll('.step-row');
+      var svgSteps = {
+        '1': document.getElementById('svg-step-1'),
+        '2': document.getElementById('svg-step-2'),
+        '3': document.getElementById('svg-step-3')
+      };
+
+      function activateStep(stepId) {
+        stepRows.forEach(function (row) {
+          row.classList.toggle('active', row.getAttribute('data-step') === stepId);
+        });
+        Object.keys(svgSteps).forEach(function (key) {
+          var el = svgSteps[key];
+          if (!el) return;
+          if (key === stepId) {
+            el.style.opacity = '1';
+            el.style.filter = 'drop-shadow(0 0 8px rgba(228, 68, 79, 0.5))';
+          } else {
+            el.style.opacity = '0.58';
+            el.style.filter = 'none';
+          }
+        });
+      }
+
+      stepRows.forEach(function (row) {
+        var handler = function () {
+          activateStep(row.getAttribute('data-step'));
+        };
+        row.addEventListener('click', handler);
+        row.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            handler();
+          }
+        });
+      });
+      activateStep('1');
+    })();
+  </script>
+</body>
+</html>
