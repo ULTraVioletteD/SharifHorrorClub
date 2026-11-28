@@ -900,10 +900,11 @@
             <text x="323" y="123" text-anchor="middle" fill="#dfd2be" font-size="11.5" font-weight="600">کتابخانه</text>
             <text x="323" y="139" text-anchor="middle" fill="#dfd2be" font-size="11.5" font-weight="600">مرکزی</text>
 
-            <!-- علم و مواد -->
+            <!-- علم و مهندسی مواد -->
             <rect x="232" y="100" width="54" height="52" rx="4" fill="#1f1927" stroke="rgba(210,169,107,0.3)" stroke-width="1.1" />
-            <text x="259" y="123" text-anchor="middle" fill="#cfc3b0" font-size="11.5" font-weight="600">علم و</text>
-            <text x="259" y="139" text-anchor="middle" fill="#cfc3b0" font-size="11.5" font-weight="600">مواد</text>
+            <text x="259" y="116" text-anchor="middle" fill="#cfc3b0" font-size="10.2" font-weight="600">علم و</text>
+            <text x="259" y="130" text-anchor="middle" fill="#cfc3b0" font-size="10.2" font-weight="600">مهندسی</text>
+            <text x="259" y="144" text-anchor="middle" fill="#cfc3b0" font-size="10.2" font-weight="600">مواد</text>
 
             <!-- سالن جابر بن حیان -->
             <rect x="174" y="100" width="52" height="52" rx="4" fill="#271824" stroke="rgba(210,169,107,0.38)" stroke-width="1.2" />
@@ -963,9 +964,8 @@
             <rect x="268" y="424" width="68" height="58" rx="4" fill="#1e1826" stroke="rgba(210,169,107,0.26)" stroke-width="1" />
             <text x="302" y="458" text-anchor="middle" fill="#c7baa6" font-size="12" font-weight="600">کامپیوتر</text>
 
-            <!-- تحقیقات زلزله -->
+            <!-- ساختمان بدون عنوان -->
             <rect x="266" y="494" width="62" height="64" rx="4" fill="#191420" stroke="rgba(210,169,107,0.2)" stroke-width="1" />
-            <text x="297" y="531" text-anchor="middle" fill="#9c907f" font-size="11">زلزله</text>
 
             <!-- عمران -->
             <rect x="242" y="574" width="70" height="54" rx="4" fill="#211724" stroke="rgba(210,169,107,0.28)" stroke-width="1" />
@@ -1035,7 +1035,7 @@
         </div>
 
         <div class="map-caption" id="routeCaption">
-          <strong>مسیر پیشنهادی از درب انرژی (نزدیک به مترو دانشگاه شریف):</strong> پس از ورود از درب انرژی، مستقیم چند قدم جلو بروید و از کنار <strong>کتابخانه مرکزی</strong> به سمت راست (غرب) بپیچید؛ با عبور از مقابل <strong>علم و مواد</strong> و <strong>سالن جابر بن حیان</strong> مستقیماً به <strong>دانشکده شیمی</strong> می‌رسید.
+          <strong>مسیر پیشنهادی از درب انرژی (نزدیک به مترو دانشگاه شریف):</strong> پس از ورود از درب انرژی، مستقیم چند قدم جلو بروید و از کنار <strong>کتابخانه مرکزی</strong> به سمت راست (غرب) بپیچید؛ با عبور از مقابل <strong>علم و مهندسی مواد</strong> و <strong>سالن جابر بن حیان</strong> مستقیماً به <strong>دانشکده شیمی</strong> می‌رسید.
         </div>
 
         <div class="map-legend">
@@ -1191,8 +1191,8 @@
       var routeCaption = document.getElementById('routeCaption');
 
       var captions = {
-        energy: '<strong>مسیر پیشنهادی از درب انرژی (نزدیک به مترو دانشگاه شریف):</strong> پس از ورود از درب انرژی، مستقیم چند قدم جلو بروید و از کنار <strong>کتابخانه مرکزی</strong> به سمت راست (غرب) بپیچید؛ با عبور از مقابل <strong>علم و مواد</strong> و <strong>سالن جابر بن حیان</strong> مستقیماً به <strong>دانشکده شیمی</strong> می‌رسید.',
-        azadi: '<strong>مسیر از درب اصلی (خیابان آزادی / BRT):</strong> پس از ورود از سردر آزادی، از کنار <strong>مسجد</strong> وارد بلوار اصلی دانشگاه شوید و مستقیم به سمت شمال (کنار <strong>برق، فیزیک، کامپیوتر</strong> و <strong>ساختمان شهید رضایی</strong>) ادامه دهید؛ کنار <strong>کتابخانه مرکزی</strong> به سمت چپ (غرب) بپیچید و پس از عبور از <strong>علم و مواد</strong> و <strong>جابر بن حیان</strong> به <strong>دانشکده شیمی</strong> می‌رسید.'
+        energy: '<strong>مسیر پیشنهادی از درب انرژی (نزدیک به مترو دانشگاه شریف):</strong> پس از ورود از درب انرژی، مستقیم چند قدم جلو بروید و از کنار <strong>کتابخانه مرکزی</strong> به سمت راست (غرب) بپیچید؛ با عبور از مقابل <strong>علم و مهندسی مواد</strong> و <strong>سالن جابر بن حیان</strong> مستقیماً به <strong>دانشکده شیمی</strong> می‌رسید.',
+        azadi: '<strong>مسیر از درب اصلی (خیابان آزادی / BRT):</strong> پس از ورود از سردر آزادی، از کنار <strong>مسجد</strong> وارد بلوار اصلی دانشگاه شوید و مستقیم به سمت شمال (کنار <strong>برق، فیزیک، کامپیوتر</strong> و <strong>ساختمان شهید رضایی</strong>) ادامه دهید؛ کنار <strong>کتابخانه مرکزی</strong> به سمت چپ (غرب) بپیچید و پس از عبور از <strong>علم و مهندسی مواد</strong> و <strong>جابر بن حیان</strong> به <strong>دانشکده شیمی</strong> می‌رسید.'
       };
 
       routeButtons.forEach(function (btn) {
